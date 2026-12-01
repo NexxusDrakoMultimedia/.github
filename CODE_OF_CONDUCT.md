@@ -88,11 +88,9 @@ Community leaders will follow these Community Impact Guidelines in determining t
 
 If you are in crisis or need urgent support, contact your local emergency services or a local crisis helpline. If you need a general support or crisis-directory resource, use a trusted local service or mental-health support line.
 
-## Statement of inclusion
+## Queer by design
 
-Nexxus Drako Multimedia is queer-run and queer-made. Trans, nonbinary, intersex, asexual, aromantic, bi, pan, lesbian, gay, and every other queer identity is welcome here, and actively supported.
-
-Trans rights are human rights.
+Nexxus Drako Multimedia is queer-run and queer-made. Trans, nonbinary, intersex, asexual, aromantic, bi, pan, lesbian, gay and every other queer voice is welcome here, and actively backed. Not tolerated, backed. Transphobia, intersexphobia, homophobia, biphobia, acephobia and any other bigotry get you removed, no warnings and no debate. Trans rights are human rights.
 
 This is not a place for tolerance of hate. This is a place for safety, respect, and creative belonging.
 

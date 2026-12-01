@@ -1,14 +1,14 @@
 # Nexxus Drako Multimedia
 
-Nexxus Drako Multimedia is the creative umbrella for Pyra Drake, a Brisbane-based autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades working as a musician, worldbuilder, game developer, board game designer, and graphic designer. This is where the weird little sparks become worlds, games, music, and stories.
+Nexxus Drako Multimedia is my creative umbrella. I'm Pyra Drake: autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades from Brisbane working as a musician, worldbuilder, indie game developer, board game designer, and graphic designer. This is where the weird little sparks become worlds, games, music, and stories.
 
-Pyra is the Founder and Creative Director, and the studio is based in Brisbane, Queensland, Australia.
+I'm the Founder and Creative Director, and the studio is based in Brisbane, Queensland, Australia.
 
 It is part brand, part archive, part game studio, part creative playground, and part community space. The work is built around imagination, craft, experimentation, and a deep love of making things that feel alive.
 
 - Website: [nexxusdrako.au](https://nexxusdrako.au/) ([source](https://github.com/NexxusDrakoMultimedia/nexxusdrako.au))
 - Email: [nexxus@nexxusdrako.au](mailto:nexxus@nexxusdrako.au)
-- Pronouns: she/her, they/them ([pronouns.page](https://en.pronouns.page/@NexxusDrako))
+- Pronouns: she/her, they/them, fae/faer ([pronouns.page](https://en.pronouns.page/@NexxusDrako))
 - Personal GitHub: [Nexxus-Drako](https://github.com/Nexxus-Drako)
 - LinkedIn: [Pyra Drake](https://www.linkedin.com/in/pyra-drake/)
 - Bluesky: [@nexxusdrako.au](https://bsky.app/profile/nexxusdrako.au)
@@ -97,9 +97,9 @@ More designs are on [BoardGameGeek](https://boardgamegeek.com/boardgamedesigner/
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [design-system](https://github.com/NexxusDrakoMultimedia/design-system) | Brand colours, type, logos, icons, and stream overlays in maroon and gold | Active |
+| [design-system](https://github.com/NexxusDrakoMultimedia/design-system) | Maroon and gold tokens, HK Modular, Orbitron and Exo 2 type, logos, a 49-icon line set, React components and stream overlays, the brand voice, the values statements, and the Drakonikan EVE Online theme. Declared AI:X on the 0RWX scale | Active |
 
-This is the visual core of the brand: the maroon and gold mood, the creative direction, the signal that Nexxus Drako Multimedia is not just a portfolio, but a living design language.
+This is the visual core of the brand: the maroon and gold mood, the creative direction, the signal that Nexxus Drako Multimedia is not just a portfolio, but a living design language. It also sets how NDM sounds and what every public project has to carry: the Acknowledgement of Country, the Queer by design statement, and an AI usage disclosure.
 
 ### Software & tools
 
@@ -147,56 +147,71 @@ The design-system ties all of that together visually, giving the whole creative 
 
 ### Streaming & video
 
-- [Twitch](https://www.twitch.tv/nexxus_drako) — live streams and gaming content
-- [YouTube](https://www.youtube.com/@NexxusDrako) — videos, showcases, and uploads
-- [StreamCharts](https://streamscharts.com/channels/nexxus_drako) — channel stats
-- [SullyGnome](https://sullygnome.com/channel/nexxus_drako) — analytics and audience tracking
+- [Twitch](https://www.twitch.tv/nexxus_drako): live streams and gaming content
+- [YouTube](https://www.youtube.com/@NexxusDrako): videos, showcases, and uploads
+- [StreamCharts](https://streamscharts.com/channels/nexxus_drako): channel stats
+- [SullyGnome](https://sullygnome.com/channel/nexxus_drako): analytics and audience tracking
 
 ### Gaming & creative profiles
 
-- [Steam](https://steamcommunity.com/id/NexxusDrako/) — games and achievements
-- [RetroAchievements](https://retroachievements.org/user/TheNexxusDrako) — retro achievement tracking
-- [BoardGameGeek](https://boardgamegeek.com/boardgamedesigner/110771/pyra-drake) — board game designs
-- [Itch.io](https://nexxus-drako.itch.io/) — game prototypes and experiments
-- [Speedrun.com](https://www.speedrun.com/users/NexxusDrako) — speedrunning profile
-- [Exophase](https://www.exophase.com/user/Nexxus_Drako/) — achievement tracking
-- [True Achievements](https://www.trueachievements.com/gamer/NexxusDrak0) — Xbox achievements
+- [Steam](https://steamcommunity.com/id/NexxusDrako/): games and achievements
+- [RetroAchievements](https://retroachievements.org/user/TheNexxusDrako): retro achievement tracking
+- [BoardGameGeek](https://boardgamegeek.com/boardgamedesigner/110771/pyra-drake): board game designs
+- [Itch.io](https://nexxus-drako.itch.io/): game prototypes and experiments
+- [Speedrun.com](https://www.speedrun.com/users/NexxusDrako): speedrunning profile
+- [Exophase](https://www.exophase.com/user/Nexxus_Drako/): achievement tracking
+- [True Achievements](https://www.trueachievements.com/gamer/NexxusDrak0): Xbox achievements
 
 ### Music & social
 
-- [Bandcamp — Itavrnai Protocol](https://itavrnaiprotocol.bandcamp.com/) — releases and albums
-- [Last.fm](https://www.last.fm/user/NexxusDrako) — music listening stats
-- [Bluesky](https://bsky.app/profile/nexxusdrako.au) — social updates and creative notes
-- [Instagram](https://www.instagram.com/thenexxusdrako/) — photos and updates
-- [Facebook](https://www.facebook.com/thenexxusdrako) — page and updates
-- [Tumblr](https://tumblr.com/nexxusdrako) — personal blog and creative space
-- [Reddit](https://www.reddit.com/user/Nexxus_Drako/) — community discussions
-- [AniList](https://anilist.co/user/NexxusDrako/) — anime and manga tracking
+- [Bandcamp (Itavrnai Protocol)](https://itavrnaiprotocol.bandcamp.com/): releases and albums
+- [Last.fm](https://www.last.fm/user/NexxusDrako): music listening stats
+- [Bluesky](https://bsky.app/profile/nexxusdrako.au): social updates and creative notes
+- [Instagram](https://www.instagram.com/thenexxusdrako/): photos and updates
+- [Facebook](https://www.facebook.com/thenexxusdrako): page and updates
+- [Tumblr](https://tumblr.com/nexxusdrako): personal blog and creative space
+- [Reddit](https://www.reddit.com/user/Nexxus_Drako/): community discussions
+- [AniList](https://anilist.co/user/NexxusDrako/): anime and manga tracking
 
 ### Amateur radio
 
-- [QRZ — VK4PKD](https://www.qrz.com/db/VK4PKD) — main callsign (licensed April 2025)
-- [QRZ — VK4UWU](https://www.qrz.com/db/VK4UWU) — community and ham radio projects
-- [Bluesky (Ham Radio)](https://bsky.app/profile/vk4pkd.bsky.social) — radio community activity
-- [World Radio League](https://app.worldradioleague.com/profile/VK4PKD) — radio league profile
+- [QRZ (VK4PKD)](https://www.qrz.com/db/VK4PKD): main callsign (licensed April 2025)
+- [QRZ (VK4UWU)](https://www.qrz.com/db/VK4UWU): community and ham radio projects
+- [Bluesky (Ham Radio)](https://bsky.app/profile/vk4pkd.bsky.social): radio community activity
+- [World Radio League](https://app.worldradioleague.com/profile/VK4PKD): radio league profile
 
 ### Other interests
 
-- [Strava](https://strava.com/athletes/nexxusdrako) — running and fitness tracking
+- [Strava](https://strava.com/athletes/nexxusdrako): running and fitness tracking
 
 ---
 
-## Acknowledgements
+## Acknowledgement of Country
 
-Nexxus Drako Multimedia was created on the stolen lands of the Jagera and Turrbal peoples, in what is now called Brisbane. Sovereignty was never ceded. This always was, and always will be, Aboriginal land. I pay my respects to Jagera and Turrbal Elders past and present, and to all Aboriginal and Torres Strait Islander peoples.
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Australian_Aboriginal_Flag.svg" alt="Australian Aboriginal flag" height="48">
 
-Colonisation didn't end. It is ongoing, and I back First Nations-led fights for land back, treaty, and truth-telling.
+<sub>Australian Aboriginal flag designed by [Harold Thomas](https://en.wikipedia.org/wiki/Harold_Thomas). Vector by Trisreed via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Australian_Aboriginal_Flag.svg), copyrighted free use.</sub>
 
-Nexxus Drako Multimedia is queer-run and queer-made. Trans, nonbinary, intersex, asexual, aromantic, bi, pan, lesbian, gay, and every other queer voice is welcome here, and actively backed, not just tolerated.
+Nexxus Drako Multimedia is created on the stolen lands of the Jagera and Turrbal peoples, in what is now called Brisbane. Sovereignty was never ceded. This always was, and always will be, Aboriginal land. I pay my respects to Jagera and Turrbal Elders past and present, to all Aboriginal and Torres Strait Islander peoples, and to Australian South Sea Islander peoples. Colonisation didn't end; it's ongoing, and I back First Nations-led fights for land back, treaty and truth-telling.
 
-Transphobia, intersexphobia, homophobia, biphobia, acephobia, and any other bigotry get you removed, with no warnings and no debate.
+## Queer by design
 
-Trans rights are human rights.
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Intersex-inclusive_pride_flag.svg" alt="Intersex-Inclusive Progress Pride flag" height="48">
+
+<sub>Intersex-Inclusive Progress Pride flag designed by [Valentino Vecchietti](https://en.wikipedia.org/wiki/Valentino_Vecchietti). Vector by Nikki via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intersex-inclusive_pride_flag.svg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).</sub>
+
+Nexxus Drako Multimedia is queer-run and queer-made. Trans, nonbinary, intersex, asexual, aromantic, bi, pan, lesbian, gay and every other queer voice is welcome here, and actively backed. Not tolerated, backed. Transphobia, intersexphobia, homophobia, biphobia, acephobia and any other bigotry get you removed, no warnings and no debate. Trans rights are human rights.
+
+## AI usage disclosure
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NexxusDrakoMultimedia/design-system/main/assets/0RWX/AI-W-dark.svg">
+  <img src="https://raw.githubusercontent.com/NexxusDrakoMultimedia/design-system/main/assets/0RWX/AI-W-light.svg" alt="0RWX AI:W, AI collaboration" height="48">
+</picture>
+
+This project follows the [0RWX](https://0rwx.com/) framework at level **WRITE (AI:W)**, which 0RWX calls AI collaboration. Claude (by Anthropic) drafted and edited parts of this profile and the community docs with me, working from my notes, my live sites and the design system. I set the direction, and I can still read, understand and fix every file myself.
+
+I'm not anti-AI, and I'm not pro-AI either. I'm pro choice: you get to decide what you're comfortable with, and this disclosure is here to help you do that. If generative AI really isn't your thing, that's fair, and this project probably isn't for you. And if you're bringing far-right politics along, this isn't the place for you either.
 
 ---
 
