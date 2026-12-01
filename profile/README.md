@@ -2,14 +2,17 @@
 
 Nexxus Drako Multimedia is the creative umbrella for Pyra Drake, a Brisbane-based autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades working as a musician, worldbuilder, game developer, board game designer, and graphic designer. This is where the weird little sparks become worlds, games, music, and stories.
 
+Pyra is the Founder and Creative Director, and the studio is based in Brisbane, Queensland, Australia.
+
 It is part brand, part archive, part game studio, part creative playground, and part community space. The work is built around imagination, craft, experimentation, and a deep love of making things that feel alive.
 
 - Website: [nexxusdrako.au](https://nexxusdrako.au/) ([source](https://github.com/NexxusDrakoMultimedia/nexxusdrako.au))
 - Email: [nexxus@nexxusdrako.au](mailto:nexxus@nexxusdrako.au)
 - Pronouns: she/her, they/them ([pronouns.page](https://en.pronouns.page/@NexxusDrako))
 - Personal GitHub: [Nexxus-Drako](https://github.com/Nexxus-Drako)
+- LinkedIn: [Pyra Drake](https://www.linkedin.com/in/pyra-drake/)
 - Bluesky: [@nexxusdrako.au](https://bsky.app/profile/nexxusdrako.au)
-- Twitch: [nexxus_drako](https://www.twitch.tv/nexxus_drako)
+- Twitch: [nexxus_drako](https://www.twitch.tv/nexxus_drako) (VTuber streams on Thursdays and Sundays)
 - YouTube: [@NexxusDrako](https://www.youtube.com/@NexxusDrako)
 - Bandcamp: [Itavrnai Protocol](https://itavrnaiprotocol.bandcamp.com/)
 - Ko-fi: [Support Pyra](https://ko-fi.com/nexxusdrako)
@@ -20,10 +23,11 @@ It is part brand, part archive, part game studio, part creative playground, and 
 
 ## Latest
 
-- **New album: Wyrm** is the newest Itavrnai Protocol release. [Get it now](https://push.fm/fl/wyrm).
-- **Last Combustion** (a racing team simulation set in a post-petrol world) has a [playable web build](https://lc.nexxusdrako.au) while it is in development.
+- **New album: Wyrm** (November 2026) is the newest Itavrnai Protocol release. [Get it now](https://push.fm/fl/wyrm).
+- **The Last Combustion of the Petrol Engine** (a racing team simulation set in a post-petrol world) has a [playable web build](https://lc.nexxusdrako.au) while it is in development.
 - **SakaTsuku Tokudaigou 2 - English** is in beta, an English patch for the Dreamcast game.
-- **Vyvrael-Chess** is a new dragon-flavoured chess engine written in Rust.
+- **Vyvrael-Chess** is a new dragon-flavoured chess engine written in Rust, now in early alpha.
+- **King and Ace Cricket** can now be played in the browser at [kac.nexxusdrako.au](https://kac.nexxusdrako.au).
 
 ---
 
@@ -53,8 +57,8 @@ In short, lots of creative threads, all braided together into one weird little g
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [Kitsu's Destiny](https://store.steampowered.com/app/1589290/Kitsus_Destiny/) | RPG Maker MZ incremental and legacy-style RPG, 1,500+ copies sold, Android version coming | Published |
-| [Last Combustion](https://github.com/NexxusDrakoMultimedia/Last-Combustion) | Racing team simulation in a post-petrol world: run a garage, sign drivers, and survive a six-round championship ([play in browser](https://lc.nexxusdrako.au)) | In development |
+| [Kitsu's Destiny](https://store.steampowered.com/app/1589290/Kitsus_Destiny/) | RPG Maker MZ incremental and legacy-style RPG, released on Steam on 11 November 2022 with Prototype and Soundtrack DLCs, 1,500+ units sold, Android version coming ([itch.io](https://nexxus-drako.itch.io/kitsus-destiny)) | Published |
+| [The Last Combustion of the Petrol Engine](https://github.com/NexxusDrakoMultimedia/Last-Combustion) | Racing team management sim in a post-petrol world: run a garage, sign drivers, and survive a six-round championship ([play in browser](https://lc.nexxusdrako.au)). Declared AI:X on the 0rwx scale: AI made, the owner curates | In development |
 | [Itch.io](https://nexxus-drako.itch.io/) | Prototypes, archived projects, and experimental game ideas | Ongoing |
 
 ### Board & card games
@@ -62,8 +66,8 @@ In short, lots of creative threads, all braided together into one weird little g
 | Project | What it is | Status |
 | --- | --- | --- |
 | [Cunning](https://github.com/NexxusDrakoMultimedia/Cunning-Game) | Trick-taking game where everyone plays face down and the best card takes the points ([Tabletop Simulator](https://steamcommunity.com/sharedfiles/filedetails/?id=3803099849)) | Playtesting |
-| [Conquest Metagame](https://github.com/NexxusDrakoMultimedia/Conquest-Metagame) | Map war where every invasion is settled by a randomly chosen board game | In development |
-| [King and Ace Cricket](https://github.com/NexxusDrakoMultimedia/king-ace-cricket) | A whole cricket match played with a standard deck of cards | Designed |
+| [Conquest Metagame](https://github.com/NexxusDrakoMultimedia/Conquest-Metagame) | Map war for 2 to 8 players where every invasion is settled by a board game picked on a wheel. Rules under CC BY-SA 4.0 | In development |
+| [King and Ace Cricket](https://github.com/NexxusDrakoMultimedia/king-ace-cricket) | A whole cricket match played with a standard 52-card deck ([web app](https://kac.nexxusdrako.au)). Rules under CC0 | Playable |
 
 More designs are on [BoardGameGeek](https://boardgamegeek.com/boardgamedesigner/110771/pyra-drake).
 
@@ -81,13 +85,13 @@ More designs are on [BoardGameGeek](https://boardgamegeek.com/boardgamedesigner/
 
 | Project | Focus | Platform |
 | --- | --- | --- |
-| [LMAST Realism](https://github.com/NexxusDrakoMultimedia/LMAST-Realism) | Real team and competition logos for Let's Make a Soccer Team!, with a kit and UI overhaul in research | PS2 / PCSX2 |
-| [LMASTER Mod](https://github.com/NexxusDrakoMultimedia/LMASTER-Mod) | Fix-and-restore mod for Let's Make a Soccer Team! (EU): bugfixes, restored features, and Full and Max editions with a hidden third tier and 2005-06 names and grounds | PS2 |
+| [LMAST Realism](https://github.com/NexxusDrakoMultimedia/LMAST-Realism) | Texture mod with real team and competition logos for Let's Make a Soccer Team!, v2.0 released, with a kit and UI overhaul in research | PS2 / PCSX2 |
+| [LMASTER Mod](https://github.com/NexxusDrakoMultimedia/LMASTER-Mod) | Fix-and-restore mod for Let's Make a Soccer Team! (EU): bugfixes, restored features, and Lite, Full and Max editions, with a hidden third tier and 2005-06 names and grounds in the bigger editions. v0.6.0 pre-release, distributed as xdelta patches | PS2 / PCSX2 |
 | [LMAST Reverse Engineering Project](https://github.com/NexxusDrakoMultimedia/LMAST-Reverse) | Research, documentation, and tooling | PS2 |
 | [SakaTsuku Tokudaigou 2 - English](https://github.com/NexxusDrakoMultimedia/SakaTsukuTokudaigou2-EN) | English translation patch (xdelta, patches only), currently in beta | Dreamcast |
 | VPF-Reverse (private) | Reverse engineering and technical documentation for Virtua Pro Football | PS2 |
 | [Vyktory Ao2DE](https://github.com/NexxusDrakoMultimedia/Vyktory-Ao2DE) | Historical strategy modding and worldbuilding | PC |
-| [Motorsport Manager Revamped](https://www.nexusmods.com/motorsportmanager/mods/9) | Vanilla-plus revamp of Motorsport Manager, made with Ohayoghurt and Lonewolf Commander | NexusMods |
+| [Motorsport Manager Revamped](https://www.nexusmods.com/motorsportmanager/mods/9) | Vanilla-plus revamp of Motorsport Manager by the MMPC-Revamped Team, made with Ohayoghurt and Lonewolf Commander. v4 released, now unsupported | NexusMods |
 
 ### Design & identity systems
 
@@ -101,18 +105,18 @@ This is the visual core of the brand: the maroon and gold mood, the creative dir
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [Vyvrael-Chess](https://github.com/NexxusDrakoMultimedia/Vyvrael-Chess) | Dragon-flavoured, UCI-compatible chess engine written in Rust | Active |
+| [Vyvrael-Chess](https://github.com/NexxusDrakoMultimedia/Vyvrael-Chess) | Dragon-flavoured, UCI-compatible chess engine written in Rust | Early alpha |
 | [nexxusdrako.au](https://github.com/NexxusDrakoMultimedia/nexxusdrako.au) | Source for the studio website | Active |
 
 ### Music & worlds
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [Itavrnai Protocol](https://itavrnaiprotocol.bandcamp.com/) | EDM and electronic music: [Genesys](https://itavrnaiprotocol.bandcamp.com/album/genesys) (early 2026, played on 4ZZZ Brisbane) and the newest album, [Wyrm](https://push.fm/fl/wyrm) | Active |
+| [Itavrnai Protocol](https://itavrnaiprotocol.bandcamp.com/) | EDM and electronic music, the 2025 reboot of Extrasolar Detonation: [Genesys](https://itavrnaiprotocol.bandcamp.com/album/genesys) (early 2026, played on 4ZZZ Brisbane) and the newest album, [Wyrm](https://push.fm/fl/wyrm) (November 2026) | Active |
 | [Extrasolar Detonation](https://extrasolardetonation.bandcamp.com/) | Earlier electronic project (2018), with regional number ones on the Atomic Music charts | Archived |
 | Itavran Union | Worldbuilding, lore, and narrative structure in a private shared universe | Active |
 
-Music licensing details are on the [website](https://nexxusdrako.au/music-licensing/).
+Music licensing: direct licensing of sound recordings and music videos is not offered at the moment. For public performance, go through [OneMusic Australia](https://onemusic.com.au); for communication (broadcast and similar), go through [PPCA](https://www.ppca.com.au). For anything they do not cover, such as compilations or sync for film and TV, email [nexxus@nexxusdrako.au](mailto:nexxus@nexxusdrako.au). Full details are on the [website](https://nexxusdrako.au/music-licensing/).
 
 ### Archive
 
@@ -166,7 +170,7 @@ The design-system ties all of that together visually, giving the whole creative 
 - [Instagram](https://www.instagram.com/thenexxusdrako/) — photos and updates
 - [Facebook](https://www.facebook.com/thenexxusdrako) — page and updates
 - [Tumblr](https://tumblr.com/nexxusdrako) — personal blog and creative space
-- [Reddit](https://reddit.com/user/DragonessPyra) — community discussions
+- [Reddit](https://www.reddit.com/user/Nexxus_Drako/) — community discussions
 - [AniList](https://anilist.co/user/NexxusDrako/) — anime and manga tracking
 
 ### Amateur radio
@@ -206,6 +210,6 @@ In recent years, the focus has shifted toward professional game development, mus
 
 ---
 
-Last updated: November 2026
+Last updated: December 2026
 
 Made with love by Pyra Drake
