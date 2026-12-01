@@ -202,17 +202,6 @@ Nexxus Drako Multimedia is created on the stolen lands of the Jagera and Turrbal
 
 Nexxus Drako Multimedia is queer-run and queer-made. Trans, nonbinary, intersex, asexual, aromantic, bi, pan, lesbian, gay and every other queer voice is welcome here, and actively backed. Not tolerated, backed. Transphobia, intersexphobia, homophobia, biphobia, acephobia and any other bigotry get you removed, no warnings and no debate. Trans rights are human rights.
 
-## AI usage disclosure
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NexxusDrakoMultimedia/design-system/main/assets/0RWX/AI-W-dark.svg">
-  <img src="https://raw.githubusercontent.com/NexxusDrakoMultimedia/design-system/main/assets/0RWX/AI-W-light.svg" alt="0RWX AI:W, AI collaboration" height="48">
-</picture>
-
-This project follows the [0RWX](https://0rwx.com/) framework at level **WRITE (AI:W)**, which 0RWX calls AI collaboration. Claude (by Anthropic) drafted and edited parts of this profile and the community docs with me, working from my notes, my live sites and the design system. I set the direction, and I can still read, understand and fix every file myself.
-
-I'm not anti-AI, and I'm not pro-AI either. I'm pro choice: you get to decide what you're comfortable with, and this disclosure is here to help you do that. If generative AI really isn't your thing, that's fair, and this project probably isn't for you. And if you're bringing far-right politics along, this isn't the place for you either.
-
 ---
 
 ## Personal note
