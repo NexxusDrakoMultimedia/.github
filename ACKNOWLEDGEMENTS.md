@@ -18,7 +18,7 @@ Nexxus Drako Multimedia is queer-run and queer-made. Trans, nonbinary, intersex,
 
 ## AI usage disclosure
 
-This project follows the [0RWX](https://0rwx.com/) framework at level **EXECUTE (AI:X)**, which 0RWX calls AI made. Claude (by Anthropic) wrote most of the profile and community docs in this repo from my notes, my live sites and the [design system](https://github.com/NexxusDrakoMultimedia/design-system); I set the direction and decided what stays and what goes.
+This project follows the [0RWX](https://0rwx.com/) framework at level **WRITE (AI:W)**, which 0RWX calls AI collaboration. Claude (by Anthropic) drafted and edited parts of the profile and community docs in this repo with me, working from my notes, my live sites and the [design system](https://github.com/NexxusDrakoMultimedia/design-system). I set the direction, and I can still read, understand and fix every file myself.
 
 I'm not anti-AI, and I'm not pro-AI either. I'm pro choice: you get to decide what you're comfortable with, and this disclosure is here to help you do that. If generative AI really isn't your thing, that's fair, and this project probably isn't for you. And if you're bringing far-right politics along, this isn't the place for you either.
 
