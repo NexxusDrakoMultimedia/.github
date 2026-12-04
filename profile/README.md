@@ -1,6 +1,6 @@
 # Nexxus Drako Multimedia
 
-Nexxus Drako Multimedia is my creative umbrella. I'm Pyra Drake: autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades from Brisbane working as a musician, worldbuilder, indie game developer, board game designer, and graphic designer. This is where the weird little sparks become worlds, games, music, and stories.
+Nexxus Drako Multimedia is my creative umbrella. I'm Pyra Drake: autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades based in Brisbane, working as a musician, worldbuilder, indie game developer, board game designer, and graphic designer. This is where the weird little sparks become worlds, games, music, and stories.
 
 I'm the Founder and Creative Director, and the studio is based in Brisbane, Queensland, Australia.
 
