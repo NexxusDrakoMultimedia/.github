@@ -10,8 +10,9 @@ It is part brand, part archive, part game studio, part creative playground, and 
 - Email: [nexxus@nexxusdrako.au](mailto:nexxus@nexxusdrako.au)
 - Pronouns: she/her, they/them, fae/faer ([pronouns.page](https://en.pronouns.page/@NexxusDrako))
 - Personal GitHub: [Nexxus-Drako](https://github.com/Nexxus-Drako)
-- LinkedIn: [Pyra Drake](https://www.linkedin.com/in/pyra-drake/)
+- LinkedIn: [Pyra Drake](https://www.linkedin.com/in/pyra-drake/) and the [Nexxus Drako Multimedia company page](https://www.linkedin.com/company/nexxus-drako-multimedia)
 - Bluesky: [@nexxusdrako.au](https://bsky.app/profile/nexxusdrako.au)
+- X: [@NexxusDrako](https://x.com/NexxusDrako)
 - Twitch: [nexxus_drako](https://www.twitch.tv/nexxus_drako) (VTuber streams on Thursdays and Sundays)
 - YouTube: [@NexxusDrako](https://www.youtube.com/@NexxusDrako)
 - Bandcamp: [Itavrnai Protocol](https://itavrnaiprotocol.bandcamp.com/)
@@ -24,9 +25,12 @@ It is part brand, part archive, part game studio, part creative playground, and 
 ## Latest
 
 - **New album: Wyrm** (November 2026) is the newest Itavrnai Protocol release. [Get it now](https://push.fm/fl/wyrm).
-- **The Last Combustion of the Petrol Engine** (a racing team simulation set in a post-petrol world) has a [playable web build](https://lc.nexxusdrako.au) while it is in development.
+- **LMASTER Mod 0.9.0** (December 2026) now patches the Japanese release of Let's Make a Soccer Team! as well as the European one, comes in four editions (Lite, Classic, Full and Max), and makes Max harder.
+- **AI IDE** is new: a multi-session workspace for Claude Code in the browser, with Linux and Windows builds. Version 0.3.0 is out.
+- **Vyvrael-Chess 0.4.0** is the first release with a neural evaluation.
+- **The Last Combustion of the Petrol Engine 0.3** adds story and fog of war and a new six-round calendar from Tasmania to Healesville. The [web build](https://lc.nexxusdrako.au) is playable while it is in development.
+- **LMAST-Reverse** has its documentation online at [lmaster.nexxusdrako.au](https://lmaster.nexxusdrako.au/), and is working on a new Team Stats page for the LMASTER Mod.
 - **SakaTsuku Tokudaigou 2 - English** is in beta, an English patch for the Dreamcast game.
-- **Vyvrael-Chess** is a new dragon-flavoured chess engine written in Rust, now in early alpha.
 - **King and Ace Cricket** can now be played in the browser at [kac.nexxusdrako.au](https://kac.nexxusdrako.au).
 
 ---
@@ -58,7 +62,7 @@ In short, lots of creative threads, all braided together into one weird little g
 | Project | What it is | Status |
 | --- | --- | --- |
 | [Kitsu's Destiny](https://store.steampowered.com/app/1589290/Kitsus_Destiny/) | RPG Maker MZ incremental and legacy-style RPG, released on Steam on 11 November 2022 with Prototype and Soundtrack DLCs, 1,500+ units sold, Android version coming ([itch.io](https://nexxus-drako.itch.io/kitsus-destiny)) | Published |
-| [The Last Combustion of the Petrol Engine](https://github.com/NexxusDrakoMultimedia/Last-Combustion) | Racing team management sim in a post-petrol world: run a garage, sign drivers, and survive a six-round championship ([play in browser](https://lc.nexxusdrako.au)). Declared AI:X on the 0rwx scale: AI made, the owner curates | In development |
+| [The Last Combustion of the Petrol Engine](https://github.com/NexxusDrakoMultimedia/Last-Combustion) | Racing team management sim in a post-petrol world: run a garage, sign drivers, and survive a six-round championship, season after season ([play in browser](https://lc.nexxusdrako.au)). Declared AI:X on the 0rwx scale: AI made, the owner curates | v0.3.1, in development |
 | [Itch.io](https://nexxus-drako.itch.io/) | Prototypes, archived projects, and experimental game ideas | Ongoing |
 
 ### Board & card games
@@ -86,8 +90,8 @@ More designs are on [BoardGameGeek](https://boardgamegeek.com/boardgamedesigner/
 | Project | Focus | Platform |
 | --- | --- | --- |
 | [LMAST Realism](https://github.com/NexxusDrakoMultimedia/LMAST-Realism) | Texture mod with real team and competition logos for Let's Make a Soccer Team!, v2.0 released, with a kit and UI overhaul in research | PS2 / PCSX2 |
-| [LMASTER Mod](https://github.com/NexxusDrakoMultimedia/LMASTER-Mod) | Fix-and-restore mod for Let's Make a Soccer Team! (EU): bugfixes, restored features, and Lite, Full and Max editions, with a hidden third tier and 2005-06 names and grounds in the bigger editions. v0.6.0 pre-release, distributed as xdelta patches | PS2 / PCSX2 |
-| [LMAST Reverse Engineering Project](https://github.com/NexxusDrakoMultimedia/LMAST-Reverse) | Research, documentation, and tooling | PS2 |
+| [LMASTER Mod](https://github.com/NexxusDrakoMultimedia/LMASTER-Mod) | Fix-and-restore mod for Let's Make a Soccer Team! (European and Japanese releases): bugfixes, restored features, and Lite, Classic, Full and Max editions. Classic adds the real 2005-06 names and grounds, Full and Max add a hidden third tier, and Max is the hard edition. v0.9.0, distributed as xdelta patches | PS2 / PCSX2 |
+| [LMAST Reverse Engineering Project](https://github.com/NexxusDrakoMultimedia/LMAST-Reverse) | Research, documentation ([lmaster.nexxusdrako.au](https://lmaster.nexxusdrako.au/)), and tooling behind the LMASTER Mod | PS2 |
 | [SakaTsuku Tokudaigou 2 - English](https://github.com/NexxusDrakoMultimedia/SakaTsukuTokudaigou2-EN) | English translation patch (xdelta, patches only), currently in beta | Dreamcast |
 | VPF-Reverse (private) | Reverse engineering and technical documentation for Virtua Pro Football | PS2 |
 | [Vyktory Ao2DE](https://github.com/NexxusDrakoMultimedia/Vyktory-Ao2DE) | Historical strategy modding and worldbuilding | PC |
@@ -105,7 +109,8 @@ This is the visual core of the brand: the maroon and gold mood, the creative dir
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [Vyvrael-Chess](https://github.com/NexxusDrakoMultimedia/Vyvrael-Chess) | Dragon-flavoured, UCI-compatible chess engine written in Rust | Early alpha |
+| [AI IDE](https://github.com/NexxusDrakoMultimedia/AI-IDE) | Multi-session browser workspace for Claude Code: run many chats side by side and see which are waiting on you. Single-file builds for Linux and Windows, GPL-3.0 | v0.3.0 |
+| [Vyvrael-Chess](https://github.com/NexxusDrakoMultimedia/Vyvrael-Chess) | Dragon-flavoured, UCI-compatible chess engine written in Rust, playing for the attack, with a neural evaluation since 0.4.0 | v0.4.0 |
 | [nexxusdrako.au](https://github.com/NexxusDrakoMultimedia/nexxusdrako.au) | Source for the studio website | Active |
 
 ### Music & worlds
@@ -167,6 +172,8 @@ The design-system ties all of that together visually, giving the whole creative 
 - [Bandcamp (Itavrnai Protocol)](https://itavrnaiprotocol.bandcamp.com/): releases and albums
 - [Last.fm](https://www.last.fm/user/NexxusDrako): music listening stats
 - [Bluesky](https://bsky.app/profile/nexxusdrako.au): social updates and creative notes
+- [X](https://x.com/NexxusDrako): social updates
+- [LinkedIn (company page)](https://www.linkedin.com/company/nexxus-drako-multimedia): studio news
 - [Instagram](https://www.instagram.com/thenexxusdrako/): photos and updates
 - [Facebook](https://www.facebook.com/thenexxusdrako): page and updates
 - [Tumblr](https://tumblr.com/nexxusdrako): personal blog and creative space
