@@ -10,8 +10,9 @@ It is part brand, part archive, part game studio, part creative playground, and 
 - Email: [nexxus@nexxusdrako.au](mailto:nexxus@nexxusdrako.au)
 - Pronouns: she/her, they/them, fae/faer ([pronouns.page](https://en.pronouns.page/@NexxusDrako))
 - Personal GitHub: [Nexxus-Drako](https://github.com/Nexxus-Drako)
-- LinkedIn: [Pyra Drake](https://www.linkedin.com/in/pyra-drake/)
+- LinkedIn: [Pyra Drake](https://www.linkedin.com/in/pyra-drake/) and the [Nexxus Drako Multimedia company page](https://www.linkedin.com/company/nexxus-drako-multimedia)
 - Bluesky: [@nexxusdrako.au](https://bsky.app/profile/nexxusdrako.au)
+- X: [@NexxusDrako](https://x.com/NexxusDrako)
 - Twitch: [nexxus_drako](https://www.twitch.tv/nexxus_drako) (VTuber streams on Thursdays and Sundays)
 - YouTube: [@NexxusDrako](https://www.youtube.com/@NexxusDrako)
 - Bandcamp: [Itavrnai Protocol](https://itavrnaiprotocol.bandcamp.com/)
@@ -171,6 +172,8 @@ The design-system ties all of that together visually, giving the whole creative 
 - [Bandcamp (Itavrnai Protocol)](https://itavrnaiprotocol.bandcamp.com/): releases and albums
 - [Last.fm](https://www.last.fm/user/NexxusDrako): music listening stats
 - [Bluesky](https://bsky.app/profile/nexxusdrako.au): social updates and creative notes
+- [X](https://x.com/NexxusDrako): social updates
+- [LinkedIn (company page)](https://www.linkedin.com/company/nexxus-drako-multimedia): studio news
 - [Instagram](https://www.instagram.com/thenexxusdrako/): photos and updates
 - [Facebook](https://www.facebook.com/thenexxusdrako): page and updates
 - [Tumblr](https://tumblr.com/nexxusdrako): personal blog and creative space
